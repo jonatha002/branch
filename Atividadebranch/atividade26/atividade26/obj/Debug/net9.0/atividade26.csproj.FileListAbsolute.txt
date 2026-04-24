@@ -1,0 +1,15 @@
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\bin\Debug\net9.0\atividade26.exe
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\bin\Debug\net9.0\atividade26.deps.json
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\bin\Debug\net9.0\atividade26.runtimeconfig.json
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\bin\Debug\net9.0\atividade26.dll
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\bin\Debug\net9.0\atividade26.pdb
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.AssemblyInfoInputs.cache
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.AssemblyInfo.cs
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.csproj.CoreCompileInputs.cache
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.sourcelink.json
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.dll
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\refint\atividade26.dll
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.pdb
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\atividade26.genruntimeconfig.cache
+C:\Users\manha.cetafest\Documents\Github01\branch\Atividadebranch\atividade26\atividade26\obj\Debug\net9.0\ref\atividade26.dll
